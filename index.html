@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media Saver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Save a video or its audio</h1>
+    <p>Paste a public YouTube, Instagram or Snapchat Spotlight link.</p>
+    <form id="form">
+      <label for="url">Link</label>
+      <input id="url" type="url" placeholder="https://..." required>
+      <div class="buttons">
+        <button type="submit" value="mp4">Download MP4</button>
+        <button type="submit" value="mp3">Download MP3</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <small>Only download content you own or have permission to save.</small>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
