@@ -5,7 +5,7 @@ const os = require('os');
 const path = require('path');
 
 const app = express();
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'public.')));
 
 const HOSTS = ['youtube.com', 'youtu.be', 'instagram.com', 'snapchat.com'];
 
